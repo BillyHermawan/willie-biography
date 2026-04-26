@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Willie | Future AI Developer</title>
+    <style>
+        /* CSS untuk UI yang Keren & Simple */
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; margin: 0; background: #0f172a; color: #f8fafc; }
+        .container { max-width: 800px; margin: auto; padding: 20px; }
+        header { text-align: center; padding: 50px 0; background: linear-gradient(135deg, #3b82f6, #8b5cf6); border-radius: 0 0 50px 50px; }
+        h1 { margin: 0; font-size: 2.5rem; }
+        .card { background: #1e293b; padding: 20px; border-radius: 15px; margin: 20px 0; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); }
+        .btn { background: #3b82f6; color: white; border: none; padding: 10px 20px; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        .btn:hover { background: #2563eb; }
+        input { padding: 10px; border-radius: 5px; border: none; width: 80%; margin-bottom: 10px; }
+        #quiz-result { font-weight: bold; margin-top: 10px; color: #10b981; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1>Halo, Saya Willie! 👋</h1>
+        <p>Siswa Kelas X | Penggemar Koding & AI</p>
+    </div>
+</header>
+
+<div class="container">
+    <div class="card">
+        <h2>Tentang Saya</h2>
+        <p>Saya adalah remaja berusia 17 tahun yang sedang menempuh pendidikan di kelas X. Saya memiliki rasa ingin tahu yang besar tentang bagaimana teknologi bekerja, khususnya di dunia pemrograman dan kecerdasan buatan.</p>
+    </div>
+
+    <div class="card">
+        <h2>Koding & AI</h2>
+        <p><strong>Koding:</strong> Adalah cara kita berbicara dengan komputer untuk memberi perintah. Ibarat menulis resep masakan, koding adalah instruksi langkah-demi-langkahnya.</p>
+        <p><strong>Kecerdasan Artifisial (AI):</strong> Adalah simulasi kecerdasan manusia yang dimodelkan dalam mesin. AI memungkinkan komputer untuk belajar dari data dan mengambil keputusan sendiri.</p>
+    </div>
+
+    <div class="card">
+        <h2>Mini Kuis: Cek Pengetahuanmu!</h2>
+        <p>Apa kepanjangan dari AI?</p>
+        <input type="text" id="quiz-answer" placeholder="Ketik jawabanmu di sini...">
+        <br>
+        <button class="btn" onclick="checkQuiz()">Cek Jawaban</button>
+        <div id="quiz-result"></div>
+    </div>
+</div>
+
+<script>
+    // Script untuk Kuis
+    function checkQuiz() {
+        const answer = document.getElementById('quiz-answer').value.toLowerCase();
+        const result = document.getElementById('quiz-result');
+        
+        if(answer.includes("artificial intelligence") || answer.includes("kecerdasan buatan")) {
+            result.innerHTML = "Tepat Sekali! Kamu hebat! 🌟";
+            result.style.color = "#10b981";
+        } else {
+            result.innerHTML = "Ayo coba lagi! Petunjuk: A... I...";
+            result.style.color = "#ef4444";
+        }
+    }
+</script>
+
+</body>
+</html>
